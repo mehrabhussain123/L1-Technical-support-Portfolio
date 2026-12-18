@@ -28,3 +28,47 @@ Aspiring IT Support Engineer looking for an opportunity to gain real-world indus
 
 ---
 **Created as a hands-on learning project.**
+
+---
+
+## Practical Lab 1: Network Troubleshooting
+
+### Scenario
+Connected a Windows 11 laptop to a mobile hotspot and performed basic network connectivity tests.
+
+### Tools Used
+- Windows 11
+- Command Prompt (CMD)
+- Mobile Hotspot
+
+### Commands Executed
+
+**1. Check IP Configuration**
+```cmd
+ipconfig
+```
+Purpose: Checked IPv4 address, subnet mask and default gateway.
+
+**2. Test Gateway Connectivity**
+```cmd
+ping <Default Gateway IP>
+```
+Purpose: Tested connectivity between laptop and mobile hotspot.
+
+**3. Test Internet Connectivity**
+```cmd
+ping 8.8.8.8
+```
+Purpose: Tested internet connectivity using Google's public DNS IP.
+
+**4. Test DNS Resolution**
+```cmd
+nslookup google.com
+```
+Purpose: Checked whether the domain name could be resolved.
+
+### Learning Outcomes
+- Understood IPv4 configuration.
+- Identified the default gateway.
+- Practised network connectivity testing.
+- Learned basic DNS troubleshooting.
