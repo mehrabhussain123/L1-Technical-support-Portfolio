@@ -72,3 +72,34 @@ Purpose: Checked whether the domain name could be resolved.
 - Identified the default gateway.
 - Practised network connectivity testing.
 - Learned basic DNS troubleshooting.
+## Project 2: Windows IT Helpdesk Troubleshooting Lab
+
+### Practical 1: Windows Services Management
+- Opened Windows Services using `services.msc`.
+- Checked Windows Update and Print Spooler services.
+- Learned Running, Stopped, Automatic, Manual and Disabled states.
+- Practised identifying when a service needs to be started or restarted.
+
+### Practical 2: Task Manager Troubleshooting
+- Monitored CPU, Memory, Disk and Network usage.
+- Identified applications consuming system resources.
+- Closed an unnecessary ChatGPT Classic application.
+- Observed RAM usage decrease from 77% to 72%.
+
+### Practical 3: Startup Apps Management
+- Inspected Windows Startup Apps using Task Manager.
+- Identified applications configured to launch automatically.
+- Disabled LinkedIn from Startup Apps.
+- Learned how startup applications affect Windows startup performance.
+
+### Tools Used
+- Windows 11
+- Task Manager
+- Windows Services (`services.msc`)
+
+### Skills Practised
+- Windows system monitoring
+- Basic service management
+- Process management
+- Startup application management
+- Basic troubleshooting and verification
